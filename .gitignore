@@ -1,0 +1,17 @@
+# data, results, and trained versions
+/data/*
+!/data/README.md
+!/data/SHA256SUMS
+/external/
+/work/
+/results/
+/quick/
+# local settings and caches
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+*.so
+.ipynb_checkpoints/
